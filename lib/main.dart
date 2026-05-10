@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'views/splash_screen.dart';
 import 'views/home_screen.dart';
 import 'views/problema_49_screen.dart';
+import 'views/412_view.dart';
+import 'views/1_view.dart';
 
 void main() {
   runApp(const MyApp());
@@ -36,9 +38,9 @@ class MyApp extends StatelessWidget {
         '/splash':     (context) => const SplashScreen(),
         '/home':       (context) => const HomeScreen(),
         '/problema49': (context) => const Problema49Screen(),
-        '/problema1':  (context) => const _PantallaProximamente(titulo: 'Problema 1'),
+        '/problema1':  (context) => const Problema1View(),
         '/problema410':(context) => const _PantallaProximamente(titulo: 'Problema 4.10'),
-        '/problema412':(context) => const _PantallaProximamente(titulo: 'Problema 4.12'),
+        '/problema412':(context) => const Problema412View(),
         '/problema413':(context) => const _PantallaProximamente(titulo: 'Problema 4.13'),
       },
     );

@@ -23,7 +23,7 @@ class NavigationMenu extends StatelessWidget {
         final problema = _problemas[index];
         // Destacar el problema 4.9 con color accent
         final color =
-            problema['ruta'] == '/problema49' ? AppColors.accent : AppColors.primary;
+            (problema['ruta'] == '/problema49' || problema['ruta'] == '/problema1' || problema['ruta'] == '/problema412') ? AppColors.accent : AppColors.primary;
         return CustomButton(
           label: problema['titulo']!,
           onPressed: () => Navigator.pushNamed(context, problema['ruta']!),
