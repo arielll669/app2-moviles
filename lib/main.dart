@@ -4,6 +4,8 @@ import 'views/home_screen.dart';
 import 'views/problema_49_screen.dart';
 import 'views/412_view.dart';
 import 'views/1_view.dart';
+import 'views/410_view.dart';
+import 'views/413_view.dart';
 
 void main() {
   runApp(const MyApp());
@@ -33,15 +35,14 @@ class MyApp extends StatelessWidget {
       ),
       // Ruta inicial de la aplicación
       initialRoute: '/splash',
-      // Definición de todas las rutas nombradas
       routes: {
-        '/splash':     (context) => const SplashScreen(),
-        '/home':       (context) => const HomeScreen(),
+        '/splash': (context) => const SplashScreen(),
+        '/home': (context) => const HomeScreen(),
+        '/problema1': (context) => const Problema1View(),
         '/problema49': (context) => const Problema49Screen(),
-        '/problema1':  (context) => const Problema1View(),
-        '/problema410':(context) => const _PantallaProximamente(titulo: 'Problema 4.10'),
-        '/problema412':(context) => const Problema412View(),
-        '/problema413':(context) => const _PantallaProximamente(titulo: 'Problema 4.13'),
+        '/problema410': (context) => const Problema410View(),
+        '/problema412': (context) => const Problema412View(),
+        '/problema413': (context) => const Problema413View(),
       },
     );
   }

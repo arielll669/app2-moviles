@@ -32,7 +32,7 @@ class HomeScreen extends StatelessWidget {
               text: 'Selecciona un problema',
               fontSize: 20,
               fontWeight: FontWeight.w600,
-              color: AppColors.primary,
+              color: AppColors.accent,
             ),
             const SizedBox(height: 20),
             const Expanded(child: NavigationMenu()),
